@@ -1,0 +1,10 @@
+Registos: 5000
+Idade: min 0, média 45.8, mediana 48.0, max 99
+Custo (€): min 38, média 1094.0, mediana 390.5, max 9715
+sexo: 2 valores distintos; F 2616, M 2384
+distrito: 10 valores distintos; Coimbra 1868, Leiria 629, Aveiro 588, Viseu 534, Castelo Branco 316, Guarda 297
+tipo_tratamento: 5 valores distintos; Consulta 1783, Exame Diagnostico 1239, Urgencia 963, Internamento 606, Cirurgia 409
+especialidade: 16 valores distintos; Ortopedia 564, Medicina Geral 469, Cardiologia 452, Pediatria 446, Oftalmologia 440, Dermatologia 428
+diagnostico: 58 valores distintos; Hipertensao 214, Fratura 212, Gastroenterite 185, Hernia discal 181, Bronquiolite 170, Traumatismo 161
+Códigos postais distintos: 4965
+Datas distintas: 365

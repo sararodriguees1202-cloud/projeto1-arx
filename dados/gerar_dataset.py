@@ -81,8 +81,12 @@ def idade_para(especialidade, tipo, rng):
     if especialidade in PEDIATRICAS:
         return rng.randint(0, 17)
     # adultos: internamentos e cirurgias tendem a ser em pessoas mais velhas
+    # (sorteia de novo fora de 18..99, em vez de cortar, para não acumular idades nos limites)
     media = 62 if tipo in ("Internamento", "Cirurgia") else 50
-    return max(18, min(99, int(rng.gauss(media, 17))))
+    while True:
+        idade = int(rng.gauss(media, 17))
+        if 18 <= idade <= 99:
+            return idade
 
 
 def main():

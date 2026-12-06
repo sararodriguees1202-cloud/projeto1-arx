@@ -1,0 +1,5 @@
+quase_identificadores,classes_equivalencia,registos_unicos,pct_unicos,prosecutor_max,prosecutor_medio_marketer,menor_classe
+idade+sexo+distrito+codigo_postal+data,5000,5000,100.0,1.0,1.0,1
+idade+sexo+codigo_postal,5000,5000,100.0,1.0,1.0,1
+idade+sexo+distrito,1417,451,9.0,1.0,0.2834,1
+idade+sexo+distrito+data,4953,4906,98.1,1.0,0.9906,1
