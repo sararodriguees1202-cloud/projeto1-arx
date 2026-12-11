@@ -1,0 +1,15 @@
+combinacao,ensaio,k,l,supressao_limite_pct,pesos,transformacao,suprimidos_n,suprimidos_pct,granularity_pct,loss_pct,avg_class_score_pct,discernibility_pct,prosecutor_max_pct,journalist_max_pct,marketer_pct,cumpre_requisitos,observacao
+Comb1,C1-Ref,5,-,5,Objetivo,"[3,0,1,8,2]",57,1.14,84.82,15.18,99.30,97.44,20.00,20.00,2.79,Sim,Melhor equilibrio (sem protecao de atributo sensivel)
+Comb1,C1-A,5,-,0,Objetivo,"[4,0,0,8,2]",0,0.00,71.79,28.21,98.76,97.56,9.09,9.09,1.60,Nao,Idade suprimida (*) falha objetivo
+Comb1,C1-B,5,-,10,Objetivo,"[3,0,0,8,2]",292,5.84,84.77,15.23,99.67,93.54,20.00,20.00,5.73,Nao,Supressao 5.84% acima do limite de 5%
+Comb1,C1-C,3,-,5,Objetivo,"[3,0,0,7,2]",240,4.80,85.71,14.29,99.74,94.60,33.33,33.33,7.18,Nao,Prosecutor 33.33% acima do limite de 20%
+Comb1,C1-D,10,-,5,Objetivo,"[3,0,2,8,2]",39,0.78,78.68,21.32,98.64,96.87,10.00,10.00,1.45,Sim,Perfil conservador (2 macrorregioes)
+Comb1,C1-E,5,-,5,Iguais_0.5,"[3,0,0,7,3]",57,1.14,72.10,27.90,99.20,96.48,20.00,20.00,2.46,Nao,Data colapsada para 2025 falha objetivo
+Comb2,C2-Ref,5,3,5,Objetivo,"[3,0,1,8,2]",57,1.14,84.83,15.17,99.30,97.44,20.00,20.00,2.79,Sim,Recomendada Comb 2 (l=3 a custo zero face a Comb 1)
+Comb2,C2-A,5,2,5,Objetivo,"[3,0,1,8,2]",57,1.14,84.82,15.18,99.30,97.44,20.00,20.00,2.79,Nao,l=2 abaixo do minimo definido (l>=3)
+Comb2,C2-B,5,4,5,Objetivo,"[2,0,1,8,2]",230,4.60,83.97,16.03,99.57,94.66,20.00,20.00,4.50,Sim,Alternativa: idade em faixas de 10 anos e l=4
+Comb2,C2-C,5,3,0,Objetivo,"[4,0,0,8,2]",0,0.00,71.79,28.21,98.76,97.56,9.09,9.09,1.60,Nao,Idade suprimida (*) falha objetivo
+Comb2,C2-D,5,3,10,Objetivo,"[3,0,0,8,2]",292,5.84,84.77,15.23,99.67,93.54,20.00,20.00,5.73,Nao,Supressao 5.84% acima do limite de 5%
+Comb2,C2-E,3,3,5,Objetivo,"[3,0,0,8,2]",113,2.26,87.99,12.01,99.71,97.12,33.33,33.33,6.54,Nao,Prosecutor 33.33% acima do limite de 20%
+Comb2,C2-F,10,3,5,Objetivo,"[3,0,2,8,2]",39,0.78,78.68,21.32,98.64,96.87,10.00,10.00,1.45,Sim,Perfil conservador com l=3 (2 macrorregioes)
+Comb2,C2-G,5,3,5,Iguais_0.5,"[3,0,0,7,3]",57,1.14,72.10,27.90,99.20,96.48,20.00,20.00,2.46,Nao,Data colapsada para 2025 falha objetivo
