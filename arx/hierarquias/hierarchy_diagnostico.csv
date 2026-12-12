@@ -1,0 +1,58 @@
+AVC,Neurologico,*
+Acne,Dermatologico,*
+Anemia,Infecioso e sistemico,*
+Aneurisma,Neurologico,*
+Ansiedade,Saude mental,*
+Apendicite,Digestivo e abdominal,*
+Arritmia,Cardiovascular,*
+Artrose,Musculoesqueletico e trauma,*
+Asma,Respiratorio,*
+Bronquiolite,Respiratorio,*
+Cancro da mama,Oncologico,*
+Cancro da prostata,Oncologico,*
+Cancro do colon,Oncologico,*
+Cancro do pulmao,Oncologico,*
+Cataratas,Oftalmologico,*
+Colecistite,Digestivo e abdominal,*
+Conjuntivite,Oftalmologico,*
+DPOC,Respiratorio,*
+Demencia,Neurologico,*
+Dermatite,Dermatologico,*
+Diabetes tipo 2,Metabolico e renal,*
+Dislipidemia,Cardiovascular,*
+Doenca de Parkinson,Neurologico,*
+Dor abdominal,Digestivo e abdominal,*
+Dor toracica,Cardiovascular,*
+Enfarte do miocardio,Cardiovascular,*
+Enxaqueca,Neurologico,*
+Epilepsia,Neurologico,*
+Febre,Infecioso e sistemico,*
+Fratura,Musculoesqueletico e trauma,*
+Gastroenterite,Digestivo e abdominal,*
+Glaucoma,Oftalmologico,*
+Hemorragia cerebral,Neurologico,*
+Hepatite C,Digestivo e abdominal,*
+Hernia discal,Musculoesqueletico e trauma,*
+Hernia inguinal,Digestivo e abdominal,*
+Hipertensao,Cardiovascular,*
+Infecao respiratoria,Respiratorio,*
+Infecao urinaria,Metabolico e renal,*
+Insuficiencia cardiaca,Cardiovascular,*
+Insuficiencia renal,Metabolico e renal,*
+Intoxicacao,Infecioso e sistemico,*
+Linfoma,Oncologico,*
+Lombalgia,Musculoesqueletico e trauma,*
+Melanoma,Oncologico,*
+Nevo,Dermatologico,*
+Nodulo pulmonar,Respiratorio,*
+Otite,Infecioso e sistemico,*
+Pneumonia,Respiratorio,*
+Psoriase,Dermatologico,*
+Retinopatia diabetica,Oftalmologico,*
+Rotina,Rotina e sem alteracoes,*
+Rotura de ligamentos,Musculoesqueletico e trauma,*
+Sem alteracoes,Rotina e sem alteracoes,*
+Sepsis,Infecioso e sistemico,*
+Traumatismo,Musculoesqueletico e trauma,*
+Tumor cerebral,Oncologico,*
+VIH,Infecioso e sistemico,*

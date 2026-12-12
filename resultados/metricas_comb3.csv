@@ -1,0 +1,12 @@
+combinacao,ensaio,k,l,supressao_limite_pct,pesos,transformacao,suprimidos_n,suprimidos_pct,granularity_pct,loss_pct,avg_class_score_pct,discernibility_pct,prosecutor_max_pct,journalist_max_pct,marketer_pct,cumpre_requisitos,observacao
+Comb3,C3-Ref,5,-,5,Objetivo,"[4,0,3,8,2]",0,0.0,51.28,58.86,87.53,87.51,0.34,0.17,0.16,Nao,"t=0.3 (dist. igual)+delta(0;0.7), amostra 2540; idade suprimida; hier. idade antiga"
+Comb3,C3-A,5,-,5,Objetivo,"[4,0,3,8,2]",0,0.0,51.28,58.86,87.53,87.51,0.34,0.17,0.16,Nao,"Sem delta: resultado igual, t-closeness e o fator limitante; hier. idade antiga"
+Comb3,C3-B,5,-,5,Objetivo,"[4,0,2,8,2]",,,,48.03,,,,,,Nao,t=0.6 (dist. igual); idade suprimida; hier. idade antiga
+Comb3,C3-C,5,-,5,Objetivo,"[4,0,0,8,2]",,,,35.53,,,,,,Nao,t=0.8 (dist. igual); idade suprimida; hier. idade antiga
+Comb3,C3-D,5,-,5,Objetivo,"[4,0,0,7,3]",,,,47.55,,,,,,Nao,t=0.3 hierarquico (diagnostico em 12 categorias); idade suprimida; hier. idade antiga
+Comb3,C3-E,5,-,5,Objetivo,"[4,0,0,8,2]",,,,33.97,,,,,,Nao,t=0.5 hierarquico; idade suprimida; hier. idade antiga
+Comb3,C3-F,5,-,5,Objetivo,"[4,0,2,8,2]",39,0.78,74.36,34.87,97.54,94.72,4.35,4.35,0.81,Sim,"t=0.5 hier., sem delta, 5000 reg.; hier. idade larga (faixas de 40); data por trimestre"
+Comb3,C3-G,5,-,5,Objetivo,"[4,0,1,8,3]",53,2.11,62.98,42.99,94.6,87.29,4.0,1.96,0.37,Nao,"t=0.5 hier.+delta(0;0.7), amostra 2517; data suprimida (nivel 3 = *) falha objetivo"
+Comb3,C3-H,5,-,5,Objetivo,"[4,0,1,8,3]",53,2.11,62.98,42.99,94.6,87.29,4.0,1.96,0.37,Nao,"delta(0;0.9): igual a C3-G, delta nao e limitante"
+Comb3,C3-I,5,-,10,Objetivo,"[4,0,2,8,2]",212,8.42,68.4,40.39,96.65,87.27,10.0,4.35,0.6,Nao,Supressao 8.42% acima do limite de 5% (mantem data por trimestre)
+Comb3,C3-J,5,-,0,Objetivo,"[5,0,2,8,2]",0,0.0,61.14,47.95,93.79,90.9,2.38,1.19,0.33,Nao,Loss 47.95% acima de 45% e idade suprimida
