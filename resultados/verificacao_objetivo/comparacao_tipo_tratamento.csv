@@ -1,0 +1,6 @@
+tipo_tratamento,n_original,custo_medio_original,n_anonimizado,custo_medio_anonimizado,diferenca_pct
+Cirurgia,409,5423.65,406,5438.64,0.28
+Consulta,1783,123.63,1763,123.6,-0.02
+Exame Diagnostico,1239,430.02,1230,430.71,0.16
+Internamento,606,2816.53,593,2818.47,0.07
+Urgencia,963,822.19,951,821.83,-0.04

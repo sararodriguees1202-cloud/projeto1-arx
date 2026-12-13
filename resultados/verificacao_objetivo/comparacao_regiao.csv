@@ -1,0 +1,5 @@
+regiao,n_original,custo_medio_original,n_anonimizado,custo_medio_anonimizado,diferenca_pct
+Centro Interior,1147,1012.78,1144,1013.88,0.11
+Centro Litoral,3085,1121.64,3085,1121.64,0.0
+Lisboa e Vale do Tejo,432,1008.2,412,1003.45,-0.47
+Norte e Outros,336,1228.02,302,1242.13,1.15

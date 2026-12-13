@@ -1,0 +1,59 @@
+diagnostico,n_original,custo_medio_original,n_anonimizado,custo_medio_anonimizado,diferenca_pct
+AVC,70,432.64,69,432.36,-0.06
+Acne,90,121.69,90,121.69,0.0
+Anemia,69,448.09,68,449.49,0.31
+Aneurisma,22,5294.23,22,5294.23,0.0
+Ansiedade,83,125.48,82,125.56,0.06
+Apendicite,28,5622.68,27,5696.78,1.32
+Arritmia,124,1293.19,124,1293.19,0.0
+Artrose,134,1963.1,134,1963.1,0.0
+Asma,141,828.51,141,828.51,0.0
+Bronquiolite,170,489.68,169,491.72,0.42
+Cancro da mama,27,5024.07,26,5059.85,0.71
+Cancro da prostata,20,6109.8,20,6109.8,0.0
+Cancro do colon,40,5493.15,40,5493.15,0.0
+Cancro do pulmao,66,3597.83,65,3626.02,0.78
+Cataratas,103,120.88,102,121.37,0.4
+Colecistite,27,5352.78,27,5352.78,0.0
+Conjuntivite,114,122.45,113,121.8,-0.53
+DPOC,80,2619.03,79,2615.03,-0.15
+Demencia,62,443.29,62,443.29,0.0
+Dermatite,89,120.96,88,120.8,-0.13
+Diabetes tipo 2,150,269.53,149,270.3,0.29
+Dislipidemia,53,402.81,53,402.81,0.0
+Doenca de Parkinson,73,465.21,72,469.46,0.91
+Dor abdominal,56,790.71,56,790.71,0.0
+Dor toracica,54,856.07,52,866.96,1.27
+Enfarte do miocardio,105,1405.11,102,1397.63,-0.53
+Enxaqueca,50,473.48,50,473.48,0.0
+Epilepsia,66,393.09,66,393.09,0.0
+Febre,69,860.55,69,860.55,0.0
+Fratura,212,1460.32,210,1461.17,0.06
+Gastroenterite,185,456.22,182,450.63,-1.23
+Glaucoma,126,126.53,125,126.52,-0.01
+Hemorragia cerebral,21,5858.43,21,5858.43,0.0
+Hepatite C,70,439.09,69,440.33,0.28
+Hernia discal,181,2632.71,178,2642.66,0.38
+Hernia inguinal,25,5077.68,25,5077.68,0.0
+Hipertensao,214,659.0,211,649.34,-1.47
+Infecao respiratoria,97,129.25,96,129.36,0.09
+Infecao urinaria,63,835.03,63,835.03,0.0
+Insuficiencia cardiaca,123,1157.08,123,1157.08,0.0
+Insuficiencia renal,42,2742.6,42,2742.6,0.0
+Intoxicacao,60,849.93,58,858.03,0.95
+Linfoma,19,5100.11,19,5100.11,0.0
+Lombalgia,93,118.73,92,117.76,-0.82
+Melanoma,82,118.2,81,118.8,0.51
+Nevo,78,122.18,75,122.84,0.54
+Nodulo pulmonar,64,434.73,64,434.73,0.0
+Otite,86,125.71,84,125.4,-0.24
+Pneumonia,146,1499.96,142,1469.96,-2.0
+Psoriase,89,125.04,89,125.04,0.0
+Retinopatia diabetica,97,118,96,118.23,0.19
+Rotina,83,128.01,82,128.26,0.19
+Rotura de ligamentos,137,2363.53,133,2371.65,0.34
+Sem alteracoes,79,427.38,78,428.95,0.37
+Sepsis,42,3034.12,41,3066.27,1.06
+Traumatismo,161,857.22,158,862.41,0.61
+Tumor cerebral,31,5388.1,31,5388.1,0.0
+VIH,59,402.41,58,400.9,-0.38
